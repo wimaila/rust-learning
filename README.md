@@ -1,4 +1,4 @@
-# 🦀 Rust Learning Journey
+# 🦀 Rust Learning
 
 A repository for random projects I've been doing for practice since the start of my rust journey.
 I put all sorts of tiny experiments here.
